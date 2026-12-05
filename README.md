@@ -1,6 +1,6 @@
 # Hachem Brahimi
 
-I trained as a statistics and data-science engineer at ENSSEA, where my master's thesis (mark 17/20) was a spatiotemporal Transformer forecasting temperature and rain at 48 locations across Algeria. Since then I have been building ML and LLM projects locally, each one evaluated against a simple baseline and reported as the numbers come out, including when they go against me.
+I hold a statistics and data-science engineering degree from ENSSEA, where my master's thesis (mark 17/20) was a spatiotemporal Transformer forecasting temperature and rain at 48 locations across Algeria. Since then I have been building ML and LLM projects locally, each one evaluated against a simple baseline and reported as the numbers come out, including when they go against me.
 
 ## What I'm looking for
 
