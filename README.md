@@ -73,6 +73,18 @@ Each repo has a problem statement, data licence, method, results and limits.
 </td>
 <td valign="top" width="50%">
 
+**[llm-eval-harness](https://github.com/Brahimi-Hachem/llm-eval-harness)**<br>eval harness for local LLMs with bootstrap CIs and a CI regression gate; qwen3:14b vs gpt-oss:20b, quality a tie at n = 60, speed 91.7 vs 54.6 tokens/s; judge checked against reference labels by Claude, not human labels (kappa 0.71, CI 0.00 to 1.00).
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+**[ab-test-analysis-r](https://github.com/Brahimi-Hachem/ab-test-analysis-r)**<br>A/B test in R (renv, testthat): +0.77 pp conversion lift (95% CI +0.60 to +0.94); the sample-ratio check caught a 96/4 split instead of 50/50.
+
+</td>
+<td valign="top" width="50%">
+
 
 
 </td>
@@ -82,7 +94,7 @@ Each repo has a problem statement, data licence, method, results and limits.
 ## Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=py,sklearn,pytorch,fastapi,docker,githubactions,git&perline=7" alt="Python, pandas, NumPy, scikit-learn, PyTorch, FastAPI, Docker, GitHub Actions, Git">
+<img src="https://skillicons.dev/icons?i=py,r,sklearn,pytorch,fastapi,docker,githubactions,git&perline=8" alt="Python, pandas, NumPy, scikit-learn, PyTorch, FastAPI, Docker, GitHub Actions, Git">
 </p>
 
 Python, pandas, NumPy, scikit-learn, LightGBM, statsmodels, PyTorch, Hugging Face Transformers, FastAPI, MLflow, Docker, GitHub Actions, pytest, Ollama. SQL (SQL Server), Power BI, Excel.
