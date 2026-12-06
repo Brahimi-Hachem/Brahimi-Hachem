@@ -97,9 +97,7 @@ Most project READMEs cover the problem, data, method, results and limits.
 <img src="https://skillicons.dev/icons?i=py,r,sklearn,pytorch,fastapi,docker,githubactions,git&perline=8" alt="Python, pandas, NumPy, scikit-learn, PyTorch, FastAPI, Docker, GitHub Actions, Git">
 </p>
 
-Python, R, pandas, NumPy, scikit-learn, LightGBM, statsmodels, PyTorch, Hugging Face Transformers, FastAPI, MLflow, Docker, GitHub Actions, Git, pytest, Ollama, Matplotlib.
-
-Also worked with: Flask, n8n, TensorFlow/Keras, XGBoost, Plotly, Seaborn, Power BI, SQL Server, Computer vision, Excel.
+Python, R, pandas, NumPy, scikit-learn, LightGBM, statsmodels, PyTorch, Hugging Face Transformers, FastAPI, MLflow, Docker, GitHub Actions, Git, pytest, Ollama, Matplotlib, Flask, n8n, TensorFlow/Keras, XGBoost, Plotly, Seaborn, SQL (SQL Server), Power BI, Excel, Computer vision.
 
 ## Activity
 
