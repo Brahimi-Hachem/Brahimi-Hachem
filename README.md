@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0F14,100:8B8AFF&height=200&section=header&text=Hachem%20Brahimi&fontSize=48&fontColor=EEF0F5&fontAlignY=38&desc=Data%20Scientist%20%C2%B7%20Data%20Analyst%20%C2%B7%20ML%20Engineer&descSize=18&descColor=EEF0F5&descAlignY=58" alt="Hachem Brahimi - Data Scientist, Data Analyst, ML Engineer" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=8B8AFF&center=true&vCenter=true&width=600&height=30&lines=Forecasting+%C2%B7+ML+pipelines+%C2%B7+local+LLM+tools;Every+result+vs+a+baseline;Limits+documented%2C+results+reported+honestly" alt="Forecasting, ML pipelines, local LLM tools. Every result vs a baseline.">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=8B8AFF&center=true&vCenter=true&width=600&height=30&lines=Forecasting+%C2%B7+ML+pipelines+%C2%B7+local+LLM+tools;Every+result+vs+a+baseline;Limits+documented%2C+results+reported+as+they+are" alt="Forecasting, ML pipelines, local LLM tools. Every result vs a baseline.">
 
 <a href="https://brahimi-hachem.github.io"><img src="https://img.shields.io/badge/Portfolio-brahimi--hachem.github.io-8B8AFF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/hachembrahimi/"><img src="https://img.shields.io/badge/LinkedIn-hachembrahimi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -10,23 +10,23 @@
 
 </div>
 
-I'm a State Engineer in Statistics and Data Science, graduated from ENSSEA (Algeria), with a strong interest in machine learning, AI engineering, and building practical data-driven systems.
+I am a state engineer in statistics and data science, graduated from ENSSEA (Algeria). I am interested in machine learning, applied AI and data-driven tools.
 
 
 
-My master's thesis, awarded **17/20**, focused on numerical weather forecasting using Continuous Spatiotemporal Transformers, exploring how deep learning can model temperature and precipitation patterns across Algeria.
+My master's thesis (mark **17/20**) is a spatiotemporal Transformer that forecasts temperature and rain at 48 locations across Algeria.
 
 
 
-Beyond academia, I've worked on applied data science projects and continue to build ML and LLM-powered systems, with a particular interest in local AI infrastructure, model deployment, and end-to-end engineering.
+Outside my studies, I build ML and LLM projects locally. My focus is local AI tools, model serving and end-to-end pipelines.
 
 
 
-I believe in evidence over hype: testing ideas against simple baselines, measuring actual performance, documenting limitations, and reporting results honestly—even when they don't support the original hypothesis.
+I test each idea against a simple baseline, measure the result, write down the limits, and report the result even when it does not support my hypothesis.
 
 ## Projects
 
-Each repo has a problem statement, data licence, method, results and limits.
+Most project READMEs cover the problem, data, method, results and limits.
 
 <table>
 <tr>
@@ -80,7 +80,7 @@ Each repo has a problem statement, data licence, method, results and limits.
 <tr>
 <td valign="top" width="50%">
 
-**[ab-test-analysis-r](https://github.com/Brahimi-Hachem/ab-test-analysis-r)**<br>A/B test in R (renv, testthat): +0.77 pp conversion lift (95% CI +0.60 to +0.94); the sample-ratio check caught a 96/4 split instead of 50/50.
+**[ab-test-analysis-r](https://github.com/Brahimi-Hachem/ab-test-analysis-r)**<br>A/B test in R (renv, testthat): +0.77 pp conversion lift (95% CI +0.60 to +0.94). The sample-ratio check found a 96.0% / 4.0% split instead of the 50/50 the test assumed. The planned split is not documented, so the result needs confirming first.
 
 </td>
 <td valign="top" width="50%">
@@ -97,7 +97,9 @@ Each repo has a problem statement, data licence, method, results and limits.
 <img src="https://skillicons.dev/icons?i=py,r,sklearn,pytorch,fastapi,docker,githubactions,git&perline=8" alt="Python, pandas, NumPy, scikit-learn, PyTorch, FastAPI, Docker, GitHub Actions, Git">
 </p>
 
-Python, pandas, NumPy, scikit-learn, LightGBM, statsmodels, PyTorch, Hugging Face Transformers, FastAPI, MLflow, Docker, GitHub Actions, pytest, Ollama. SQL (SQL Server), Power BI, Excel.
+Python, R, pandas, NumPy, scikit-learn, LightGBM, statsmodels, PyTorch, Hugging Face Transformers, FastAPI, MLflow, Docker, GitHub Actions, Git, pytest, Ollama, Matplotlib.
+
+Also worked with: Flask, n8n, TensorFlow/Keras, XGBoost, Plotly, Seaborn, Power BI, SQL Server, Computer vision, Excel.
 
 ## Activity
 
