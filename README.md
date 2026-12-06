@@ -37,14 +37,26 @@ Most project READMEs cover the problem, data, method, results and limits.
 </td>
 <td valign="top" width="50%">
 
-**[fraud-detection-cost-threshold](https://github.com/Brahimi-Hachem/fraud-detection-cost-threshold)**<br>fraud classifier with a cost-matrix decision threshold, test PR-AUC 0.800 on 75 frauds (95% CI 0.690 to 0.868).
+**[energy-demand-forecasting](https://github.com/Brahimi-Hachem/energy-demand-forecasting)**<br>day-ahead Belgian grid demand, LightGBM MAE 327 MW vs 388 seasonal naive and 500 SARIMA over a 4-fold rolling backtest.
 
 </td>
 </tr>
 <tr>
 <td valign="top" width="50%">
 
-**[energy-demand-forecasting](https://github.com/Brahimi-Hachem/energy-demand-forecasting)**<br>day-ahead Belgian grid demand, LightGBM MAE 327 MW vs 388 seasonal naive and 500 SARIMA over a 4-fold rolling backtest.
+**[fraud-detection-cost-threshold](https://github.com/Brahimi-Hachem/fraud-detection-cost-threshold)**<br>fraud classifier with a cost-matrix decision threshold, test PR-AUC 0.800 on 75 frauds (95% CI 0.690 to 0.868).
+
+</td>
+<td valign="top" width="50%">
+
+**[ab-test-analysis-r](https://github.com/Brahimi-Hachem/ab-test-analysis-r)**<br>A/B test in R (renv, testthat): +0.77 pp conversion lift (95% CI +0.60 to +0.94). The sample-ratio check found a 96.0% / 4.0% split instead of the 50/50 the test assumed. The planned split is not documented, so the result needs confirming first.
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+**[arabic-english-text-classification-hf](https://github.com/Brahimi-Hachem/arabic-english-text-classification-hf)**<br>Arabic tweet sentiment, fine-tuned XLM-RoBERTa macro-F1 0.932 vs 0.924 for a TF-IDF baseline, with error analysis by dialect marker.
 
 </td>
 <td valign="top" width="50%">
@@ -56,7 +68,7 @@ Most project READMEs cover the problem, data, method, results and limits.
 <tr>
 <td valign="top" width="50%">
 
-**[arabic-english-text-classification-hf](https://github.com/Brahimi-Hachem/arabic-english-text-classification-hf)**<br>Arabic tweet sentiment, fine-tuned XLM-RoBERTa macro-F1 0.932 vs 0.924 for a TF-IDF baseline, with error analysis by dialect marker.
+**[llm-eval-harness](https://github.com/Brahimi-Hachem/llm-eval-harness)**<br>eval harness for local LLMs with bootstrap CIs and a CI regression gate; qwen3:14b vs gpt-oss:20b, quality a tie at n = 60, speed 91.7 vs 54.6 tokens/s; judge checked against reference labels by Claude, not human labels (kappa 0.71, CI 0.00 to 1.00).
 
 </td>
 <td valign="top" width="50%">
@@ -73,14 +85,26 @@ Most project READMEs cover the problem, data, method, results and limits.
 </td>
 <td valign="top" width="50%">
 
-**[llm-eval-harness](https://github.com/Brahimi-Hachem/llm-eval-harness)**<br>eval harness for local LLMs with bootstrap CIs and a CI regression gate; qwen3:14b vs gpt-oss:20b, quality a tie at n = 60, speed 91.7 vs 54.6 tokens/s; judge checked against reference labels by Claude, not human labels (kappa 0.71, CI 0.00 to 1.00).
+**[notekeeper-api](https://github.com/Brahimi-Hachem/notekeeper-api)**<br>FastAPI backend for user registration, JWT authentication and user-scoped notes, with PostgreSQL, Alembic and pytest.
 
 </td>
 </tr>
 <tr>
 <td valign="top" width="50%">
 
-**[ab-test-analysis-r](https://github.com/Brahimi-Hachem/ab-test-analysis-r)**<br>A/B test in R (renv, testthat): +0.77 pp conversion lift (95% CI +0.60 to +0.94). The sample-ratio check found a 96.0% / 4.0% split instead of the 50/50 the test assumed. The planned split is not documented, so the result needs confirming first.
+**[notekeeper-ui](https://github.com/Brahimi-Hachem/notekeeper-ui)**<br>Streamlit frontend for the NoteKeeper API, with a Dockerfile for deployment.
+
+</td>
+<td valign="top" width="50%">
+
+**[tasker](https://github.com/Brahimi-Hachem/tasker)**<br>Command-line task tracker in Python with JSON storage, pyproject.toml packaging and tests.
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+**[mini-postgreSQL](https://github.com/Brahimi-Hachem/mini-postgreSQL)**<br>PostgreSQL e-commerce schema (customers, products, orders, order items) with joins, aggregations and indexes.
 
 </td>
 <td valign="top" width="50%">
