@@ -10,13 +10,27 @@
 
 </div>
 
-### Hi, I'm Hachem
+### Hey, I'm Hachem 👋
 
-ML / MLOps engineer, trained as a state engineer in statistics and data science at **ENSSEA** (Algeria). I build forecasting models, ML pipelines and local LLM tools, with tests and CI. I track and register models with MLflow; serving them in production is my next step.
+I'm a Statistics & Data Science State Engineer from ENSSEA, Algeria, working at the intersection of Machine Learning, AI Engineering, and MLOps.
 
-- **Thesis (17/20):** a spatiotemporal Transformer forecasting temperature and rain at 48 locations across Algeria (public rebuild: 12 locations).
-- **Side projects:** local LLM tools, evaluation harnesses and an MLflow tracking setup, all running on my own machine.
-- **How I work:** every model faces a simple baseline first. I measure, write down the limits, and publish the result even when it goes against my hypothesis.
+I enjoy taking ideas beyond notebooks: building models, designing evaluation pipelines, experimenting with local LLMs, and turning prototypes into systems that can actually be used.
+
+My approach to engineering is simple: measure before claiming, establish a baseline before adding complexity, and be honest about what doesn't work.
+
+What I build:
+
+Machine Learning: Forecasting, statistical modeling, classification, and model evaluation.
+
+AI Engineering: Local LLMs, RAG systems, inference APIs, and evaluation frameworks.
+
+MLOps: Experiment tracking, model versioning, reproducible pipelines, testing, and containerization.
+
+My academic background includes a Master's thesis (17/20) on spatiotemporal Transformers for weather forecasting across Algeria.
+
+I'm currently focused on becoming a stronger AI/ML engineer by building practical systems, understanding the infrastructure behind them, and documenting what I learn along the way.
+
+I believe a model should earn its complexity through evidence, not assumptions.
 
 ## Projects
 
