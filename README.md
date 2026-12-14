@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0F14,100:8B8AFF&height=200&section=header&text=Hachem%20Brahimi&fontSize=48&fontColor=EEF0F5&fontAlignY=38&desc=ML%20%2F%20MLOps%20Engineer&descSize=18&descColor=EEF0F5&descAlignY=58" alt="Hachem Brahimi - ML / MLOps Engineer" width="100%">
+<h1 align="center">Hachem Brahimi</h1>
+
+<p align="center"><strong>AI/ML Engineer · Data Science · MLOps</strong></p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=8B8AFF&center=true&vCenter=true&width=600&height=30&lines=Every+model+vs+a+simple+baseline;Limits+written+down%2C+results+reported+as+they+are" alt="Every model vs a simple baseline. Limits written down, results reported as they are.">
 
-<a href="https://brahimi-hachem.github.io"><img src="https://img.shields.io/badge/Portfolio-brahimi--hachem.github.io-8B8AFF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/hachembrahimi/"><img src="https://img.shields.io/badge/LinkedIn-hachembrahimi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:brahimihachem08@gmail.com"><img src="https://img.shields.io/badge/Email-brahimihachem08%40gmail.com-444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<p align="center"><a href="https://brahimi-hachem.github.io"><img src="https://img.shields.io/badge/Portfolio-brahimi--hachem.github.io-8B8AFF?style=flat&logo=githubpages&logoColor=white" alt="Portfolio"></a><a href="https://www.linkedin.com/in/hachembrahimi/"><img src="https://img.shields.io/badge/LinkedIn-hachembrahimi-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a><a href="mailto:brahimihachem08@gmail.com"><img src="https://img.shields.io/badge/Email-brahimihachem08%40gmail.com-444?style=flat&logo=gmail&logoColor=white" alt="Email"></a><a href="https://brahimi-hachem.github.io/cv.pdf"><img src="https://img.shields.io/badge/CV-PDF-8B8AFF?style=flat&logo=readthedocs&logoColor=white" alt="CV (PDF)"></a></p>
 
 </div>
 
@@ -18,15 +18,13 @@ I enjoy taking ideas beyond notebooks: building models, designing evaluation pip
 
 My approach to engineering is simple: measure before claiming, establish a baseline before adding complexity, and be honest about what doesn't work.
 
-What I build:
+**What I build**
 
-Machine Learning: Forecasting, statistical modeling, classification, and model evaluation.
+| Machine Learning | AI Engineering | MLOps |
+|---|---|---|
+| Forecasting, statistical modeling, classification, and model evaluation. | Local LLMs, RAG systems, inference APIs, and evaluation frameworks. | Experiment tracking, model versioning, reproducible pipelines, testing, and containerization. |
 
-AI Engineering: Local LLMs, RAG systems, inference APIs, and evaluation frameworks.
-
-MLOps: Experiment tracking, model versioning, reproducible pipelines, testing, and containerization.
-
-My academic background includes a Master's thesis (17/20) on spatiotemporal Transformers for weather forecasting across Algeria.
+My academic background includes a Master's thesis on spatiotemporal Transformers for weather forecasting across Algeria.
 
 I'm currently focused on becoming a stronger AI/ML engineer by building practical systems, understanding the infrastructure behind them, and documenting what I learn along the way.
 
@@ -44,14 +42,16 @@ Each ML project README covers the problem, data, method, results and limits.
 
 **[weather-spatiotemporal-forecast](https://github.com/Brahimi-Hachem/weather-spatiotemporal-forecast)**<br>
 **Forecasts temperature in Algerian cities the model never saw in training.**<br>
-Public rebuild of my thesis at 12 locations. 1-hour MAE **0.502 °C** vs 0.728 °C for persistence. At 24 hours it does not beat persistence, and the README shows it.
+Public rebuild of my thesis at 12 locations. 1-hour MAE **0.502 °C** vs 0.728 °C for persistence. At 24 hours it does not beat persistence, and the README shows it.<br>
+<sub>PyTorch · LightGBM · pandas · NASA POWER</sub>
 
 </td>
 <td valign="top" width="50%">
 
 **[energy-demand-forecasting](https://github.com/Brahimi-Hachem/energy-demand-forecasting)**<br>
 **Day-ahead demand forecast for the Belgian power grid.**<br>
-LightGBM MAE **327 MW** vs 388 MW seasonal naive and 500 MW SARIMA, over a 4-fold rolling backtest.
+LightGBM MAE **327 MW** vs 388 MW seasonal naive and 500 MW SARIMA, over a 4-fold rolling backtest.<br>
+<sub>LightGBM · statsmodels · pandas</sub>
 
 </td>
 </tr>
@@ -65,7 +65,8 @@ LightGBM MAE **327 MW** vs 388 MW seasonal naive and 500 MW SARIMA, over a 4-fol
 
 **[fraud-detection-cost-threshold](https://github.com/Brahimi-Hachem/fraud-detection-cost-threshold)**<br>
 **Fraud classifier whose decision threshold is set by what errors cost, not by 0.5.**<br>
-Test PR-AUC **0.800** (95% CI 0.690 to 0.868) on 75 frauds.
+Test PR-AUC **0.800** (95% CI 0.690 to 0.868) on 75 frauds.<br>
+<sub>LightGBM · scikit-learn · pandas · SHAP</sub>
 
 </td>
 <td valign="top" width="50%">
@@ -87,7 +88,8 @@ Test PR-AUC **0.800** (95% CI 0.690 to 0.868) on 75 frauds.
 
 **[arabic-english-text-classification-hf](https://github.com/Brahimi-Hachem/arabic-english-text-classification-hf)**<br>
 **Sentiment on Arabic tweets, with errors broken down by dialect marker.**<br>
-Fine-tuned XLM-RoBERTa macro-F1 **0.932** vs 0.924 for a TF-IDF baseline.
+Fine-tuned XLM-RoBERTa macro-F1 **0.932** vs 0.924 for a TF-IDF baseline.<br>
+<sub>PyTorch · Transformers · scikit-learn</sub>
 
 </td>
 <td valign="top" width="50%">
@@ -104,7 +106,8 @@ Retrieval hit@5 **0.944** on a 60-question golden set over 34 doc pages.<br>
 
 **[llm-eval-harness](https://github.com/Brahimi-Hachem/llm-eval-harness)**<br>
 **Compares local LLMs with confidence intervals and fails CI on a regression.**<br>
-qwen3:14b vs gpt-oss:20b: quality a tie at n = 60, speed **91.7 vs 54.6 tokens/s**. Judge agreement kappa 0.71 (CI 0.00 to 1.00) against reference labels, not human labels.
+qwen3:14b vs gpt-oss:20b: quality a tie at n = 60, speed **91.7 vs 54.6 tokens/s**. Judge agreement kappa 0.71 (CI 0.00 to 1.00) against reference labels, not human labels.<br>
+<sub>Python · Ollama · pytest · GitHub Actions</sub>
 
 </td>
 </tr>
@@ -135,8 +138,23 @@ SSE streaming and JSON logs, **16 tests**, Docker image built in CI.<br>
 
 ### Other
 
-- **[HabitTracker](https://github.com/Brahimi-Hachem/HabitTracker)**: an offline-first habit tracker and planner (installable PWA) with optional Supabase sync. [Live demo](https://brahimi-hachem.github.io/HabitTracker/)
-- **[notekeeper-api](https://github.com/Brahimi-Hachem/notekeeper-api)**: a notes backend with JWT auth, user-scoped notes and Alembic migrations (FastAPI, PostgreSQL).
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**[HabitTracker](https://github.com/Brahimi-Hachem/HabitTracker)**<br>
+An offline-first habit tracker and planner (installable PWA) with optional Supabase sync.<br>
+[Live demo](https://brahimi-hachem.github.io/HabitTracker/)
+
+</td>
+<td valign="top" width="50%">
+
+**[notekeeper-api](https://github.com/Brahimi-Hachem/notekeeper-api)**<br>
+A notes backend with JWT auth, user-scoped notes and Alembic migrations (FastAPI, PostgreSQL).
+
+</td>
+</tr>
+</table>
 
 ## Stack
 
