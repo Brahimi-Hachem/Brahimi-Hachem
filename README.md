@@ -34,6 +34,21 @@ I believe a model should earn its complexity through evidence, not assumptions.
 
 Each ML project README covers the problem, data, method, results and limits.
 
+### Computer vision
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**[building-footprints-unseen-cities](https://github.com/Brahimi-Hachem/building-footprints-unseen-cities)**<br>
+**Finds buildings in satellite images, then tests the model on a city it never saw.**<br>
+F1 0.871 on new streets of Las Vegas, but **0.152** on the Khartoum test zone. A third training city and 100 local tiles bring it to **0.453**, and it still misses 59% of the buildings there.<br>
+<sub>PyTorch · U-Net · rasterio · MapLibre</sub>
+
+</td>
+</tr>
+</table>
+
 ### Forecasting & time series
 
 <table>
