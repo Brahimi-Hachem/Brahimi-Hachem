@@ -93,6 +93,16 @@ Test PR-AUC **0.800** (95% CI 0.690 to 0.868) on 75 frauds.<br>
 
 </td>
 </tr>
+<tr>
+<td valign="top" width="50%">
+
+**[ecommerce-sql-analytics-dashboard](https://github.com/Brahimi-Hachem/ecommerce-sql-analytics-dashboard)**<br>
+**Retail transactions modelled in SQL and explored in a seven-page dashboard.**<br>
+**22%** of products make 80% of net revenue, from 1.03 million sales lines reconciled to the source file. Practice project on public data.<br>
+<sub>SQL · DuckDB · Streamlit · Plotly</sub>
+
+</td>
+</tr>
 </table>
 
 ### NLP, LLM & local AI
@@ -179,7 +189,7 @@ A notes backend with JWT auth, user-scoped notes and Alembic migrations (FastAPI
 
 | Area | Tools |
 |---|---|
-| Languages & data | Python, R (renv, testthat), pandas, NumPy, Matplotlib |
+| Languages & data | Python, R (renv, testthat), SQL, pandas, NumPy, Matplotlib, DuckDB, Plotly, Streamlit |
 | ML & statistics | PyTorch, scikit-learn, LightGBM, statsmodels, SHAP |
 | NLP & LLM | Hugging Face Transformers, Ollama, RAG, LLM evaluation |
 | Serving & MLOps | FastAPI, MLflow, Docker, GitHub Actions, pytest, Git |
