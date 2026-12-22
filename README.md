@@ -96,7 +96,7 @@ Test PR-AUC **0.800** (95% CI 0.690 to 0.868) on 75 frauds.<br>
 <tr>
 <td valign="top" width="50%">
 
-**[ecommerce-sql-analytics-dashboard](https://github.com/Brahimi-Hachem/ecommerce-sql-analytics-dashboard)**<br>
+**[ecommerce-sql-analytics-dashboard](https://github.com/Brahimi-Hachem/ecommerce-sql-analytics-dashboard)** · [live dashboard](https://hachem-retail-analytics.streamlit.app)<br>
 **Retail transactions modelled in SQL and explored in a seven-page dashboard.**<br>
 **22%** of products make 80% of net revenue, from 1.03 million sales lines reconciled to the source file. Practice project on public data.<br>
 <sub>SQL · DuckDB · Streamlit · Plotly</sub>
