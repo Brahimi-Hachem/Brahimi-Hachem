@@ -46,6 +46,14 @@ F1 0.871 on new streets of Las Vegas, but **0.152** on the Khartoum test zone. A
 <sub>PyTorch · U-Net · rasterio · MapLibre</sub>
 
 </td>
+<td valign="top" width="50%">
+
+**[drone-traffic-counter](https://github.com/Brahimi-Hachem/drone-traffic-counter)**<br>
+**Counts vehicles in drone video and checks the result against a hand count.**<br>
+On three one-minute test clips, **2 missed and 1 extra** out of 80 hand-counted vehicles. Pretrained detector, no fine-tuning; a small test on easy daytime video.<br>
+<sub>RF-DETR · ByteTrack · OpenCV · pytest</sub>
+
+</td>
 </tr>
 </table>
 
