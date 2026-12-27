@@ -12,7 +12,7 @@
 
 ### Hey, I'm Hachem 👋
 
-I'm a Statistics & Data Science State Engineer from ENSSEA, Algeria, working at the intersection of Machine Learning, AI Engineering, and MLOps.
+I'm a Statistics & Data Science Master's graduate from ENSSEA, Algeria, working at the intersection of Machine Learning, AI Engineering, and MLOps.
 
 I enjoy taking ideas beyond notebooks: building models, designing evaluation pipelines, experimenting with local LLMs, and turning prototypes into systems that can actually be used.
 
